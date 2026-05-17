@@ -1,0 +1,14 @@
+# Java
+*.class
+
+# VS Code
+.vscode/
+
+# Build
+bin/
+out/
+target/
+
+# IntelliJ
+.idea/
+*.imlgit checkout dev
