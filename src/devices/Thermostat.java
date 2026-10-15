@@ -1,19 +1,19 @@
 package devices;
 
-import observer.DeviceEventManager;
+import observer.Subject;
 
 public class Thermostat implements Device {
-    private final DeviceEventManager eventManager;
+    private final Subject eventManager;
     private int temperature;
 
-    public Thermostat(DeviceEventManager eventManager) {
+    public Thermostat(Subject eventManager) {
         this.eventManager = eventManager;
         this.temperature = 24;
     }
 
     public void setTemp(int temperature) {
         this.temperature = temperature;
-        eventManager.notify(getName(), "temperature set to " + temperature + "°C");
+        eventManager.notify(getName(), "temperature set to " + temperature + "\u00B0C");
     }
 
     public int getTemp() {
@@ -27,6 +27,6 @@ public class Thermostat implements Device {
 
     @Override
     public String getStatus() {
-        return "Thermostat: " + temperature + "°C";
+        return "Thermostat: " + temperature + "\u00B0C";
     }
 }

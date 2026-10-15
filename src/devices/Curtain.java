@@ -1,12 +1,12 @@
 package devices;
 
-import observer.DeviceEventManager;
+import observer.Subject;
 
 public class Curtain implements Device {
-    private final DeviceEventManager eventManager;
+    private final Subject eventManager;
     private boolean open;
 
-    public Curtain(DeviceEventManager eventManager) {
+    public Curtain(Subject eventManager) {
         this.eventManager = eventManager;
         this.open = true;
     }

@@ -1,14 +1,14 @@
 package devices;
 
-import observer.DeviceEventManager;
+import observer.Subject;
 
 public class MusicPlayer implements Device {
-    private final DeviceEventManager eventManager;
+    private final Subject eventManager;
     private boolean isOn;
     private int volume;
     private String playlist;
 
-    public MusicPlayer(DeviceEventManager eventManager) {
+    public MusicPlayer(Subject eventManager) {
         this.eventManager = eventManager;
         this.isOn = false;
         this.volume = 0;

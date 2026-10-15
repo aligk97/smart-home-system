@@ -1,13 +1,13 @@
 package devices;
 
-import observer.DeviceEventManager;
+import observer.Subject;
 
 public class Light implements Device {
-    private final DeviceEventManager eventManager;
+    private final Subject eventManager;
     private boolean isOn;
     private int brightness;
 
-    public Light(DeviceEventManager eventManager) {
+    public Light(Subject eventManager) {
         this.eventManager = eventManager;
         this.isOn = true;
         this.brightness = 100;

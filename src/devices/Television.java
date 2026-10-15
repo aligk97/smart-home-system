@@ -1,13 +1,13 @@
 package devices;
 
-import observer.DeviceEventManager;
+import observer.Subject;
 
 public class Television implements Device {
-    private final DeviceEventManager eventManager;
+    private final Subject eventManager;
     private boolean isOn;
     private String source;
 
-    public Television(DeviceEventManager eventManager) {
+    public Television(Subject eventManager) {
         this.eventManager = eventManager;
         this.isOn = false;
         this.source = "None";
